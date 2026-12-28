@@ -134,7 +134,7 @@ library
                       , mtl >= 2.2.1 && < 2.4
                       , optparse-applicative
                       , time-locale-compat
-                      , megaparsec < 10
+                      , megaparsec < 11
                       , streaming-commons
                       , template-haskell
                       , template-haskell-compat-v0208 >= 0.1.9
