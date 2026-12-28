@@ -2,7 +2,7 @@ flags: {}
 packages:
 - '.'
 
-resolver: nightly-2026-07-27
+resolver: nightly-2026-12-28
 extra-deps: []
 
 allow-newer: false
